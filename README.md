@@ -1,7 +1,4 @@
-## Hi there 👋
-
-<!--
-*# 💫 About Me:
+# 💫 About Me:
 🚀 About Me<br><br><br>🎓 I'm currently a student, always learning and building<br>💻 Skilled in the MERN Stack (MongoDB, Express, React, Node.js)<br>🌱 Currently diving deep into Machine Learning<br>📚 A constant learner — always exploring new tech and ideas<br>⚡ Fun fact: I believe every bug is just a lesson in disguise
 
 
@@ -27,16 +24,4 @@
 ---
 [![](https://komarev.com/ghpvc/?username=Krishna62186&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->*Krishna62186/Krishna62186** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
