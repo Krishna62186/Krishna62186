@@ -1,4 +1,4 @@
-# 💫 About Me:
+#                                       Krishna Maheshwari
 🚀 About Me<br><br><br>🎓 I'm currently a student, always learning and building<br>💻 Skilled in the MERN Stack (MongoDB, Express, React, Node.js)<br>🌱 Currently diving deep into Machine Learning<br>📚 A constant learner — always exploring new tech and ideas<br>⚡ Fun fact: I believe every bug is just a lesson in disguise
 
 
